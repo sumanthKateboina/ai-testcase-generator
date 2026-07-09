@@ -4,7 +4,6 @@ import { useProjectStore } from '../store/projectStore';
 import { 
   FolderGit, 
   UploadCloud, 
-  Github, 
   Trash2, 
   Plus, 
   Loader2, 
@@ -154,7 +153,7 @@ const DashboardPage = () => {
               onClick={() => handleOpenModal('github')}
               className="flex items-center justify-center gap-2 bg-indigo-600 text-white px-5 py-2.5 rounded-xl text-sm font-medium hover:bg-indigo-500 shadow-md shadow-indigo-600/15"
             >
-              <Github className="w-4 h-4" />
+              <GitBranch className="w-4 h-4" />
               <span>Import GitHub Link</span>
             </button>
           </div>
@@ -188,7 +187,7 @@ const DashboardPage = () => {
                 
                 {project.repositoryUrl && (
                   <p className="text-xs font-mono text-gray-500 mt-1 truncate flex items-center gap-1.5">
-                    <Github className="w-3.5 h-3.5" />
+                    <GitBranch className="w-3.5 h-3.5" />
                     <span>{project.repositoryUrl.replace('https://github.com/', '')}</span>
                   </p>
                 )}
@@ -228,7 +227,7 @@ const DashboardPage = () => {
                   </>
                 ) : (
                   <>
-                    <Github className="w-5 h-5 text-indigo-400" />
+                    <GitBranch className="w-5 h-5 text-indigo-400" />
                     <span>Import GitHub Repository</span>
                   </>
                 )}
@@ -285,7 +284,7 @@ const DashboardPage = () => {
                   <label className="block text-xs font-mono text-gray-400 uppercase tracking-wider mb-2">GitHub Repository URL</label>
                   <div className="relative">
                     <span className="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-500">
-                      <Github className="w-5 h-5" />
+                      <GitBranch className="w-5 h-5" />
                     </span>
                     <input
                       type="url"
